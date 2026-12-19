@@ -32,8 +32,11 @@ const Project = ({
     return (
         <Card className=" relative mx-auto w-full pt-0">
             <div className="w-full px-2 pt-2">
-                <div className={`relative w-full aspect-video overflow-hidden rounded-t-lg ${title.includes('shiuli') ? 'bg-[#faf6ef]' : ''}`}>
+                <div
+                    className={`relative w-full aspect-video overflow-hidden rounded-t-lg ${title.includes('shiuli') ? 'bg-[#faf6ef]' : ''}`}
+                >
                     <Image
+                        loading="eager"
                         src={image}
                         fill
                         sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, 384px"

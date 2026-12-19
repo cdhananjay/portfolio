@@ -2,35 +2,38 @@ import type { projectProp } from '@/components/Project';
 
 const projects: projectProp[] = [
     {
-        image: '/email-verifier-website.png',
-        title: 'Email Verifier - Discord Bot',
-        description: "Discord bot to restrict server access to verified institutional email domains without exposing anyone's full identity.",
-        tags: ["discord.js", "Nextjs", "BetterAuth", "Postgres", "Prisma"],
-        githubLink: "https://github.com/cdhananjay/email-verifier",
-        liveLink: "https://email-verifier-bot.vercel.app/"
-    },
-    {
-        image: '/smriti.png',
-        title: 'Smriti - Blog Site',
-        description: "A modern blog platform with full-text search, Markdown editing, and user profiles. Explore blogs on any topic.",
-        tags: ["React", "Express", "Postgres"],
-        githubLink: "https://github.com/cdhananjay/smriti",
-        liveLink: "https://smriti-blog.up.railway.app/"
+        image: '/entryplug.png',
+        title: 'entryplug',
+        description:
+            'An event management, ticketing, and door check-in platform built as a Bun monorepo.',
+        tags: [
+            'typescript',
+            'express',
+            'better-auth',
+            'postgres',
+            'next.js',
+            'drizzle',
+            'bun',
+        ],
+        githubLink: 'https://github.com/cdhananjay/entryplug',
+        liveLink: 'https://entryplug.vercel.app/',
     },
     {
         image: '/shiuli.png',
-        title: 'shiuli - Todo List App',
-        description: 'A todo list app for android & ios.',
-        tags: ['Dart', 'Flutter', 'Android', 'ios'],
+        title: 'shiuli',
+        description:
+            'A clean, offline-first todo list app for Android and iOS built with Flutter, Material 3, and SQLite.',
+        tags: ['dart', 'flutter', 'material3', 'sqlite'],
         githubLink: 'https://github.com/cdhananjay/shiuli',
     },
     {
-        image: '/75orDie.png',
-        title: '75orDie - Attendance tracker',
-        description: 'Attendance tracker for students to create subjects, edit timetable, mark and edit their attendance.',
-        tags: ['Express', 'React', 'Drizzle', 'Postgres'],
-        githubLink: 'https://github.com/cdhananjay/75orDie',
-        liveLink: 'https://seven5ordie.onrender.com/',
+        image: '/portfolio.png',
+        title: 'this website',
+        description:
+            'A minimal personal portfolio built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui.',
+        tags: ['typescript', 'next.js', 'tailwind', 'shadcn'],
+        githubLink: 'https://github.com/cdhananjay/portfolio',
+        liveLink: 'https://dhananjayc.vercel.app/',
     },
 ];
 export default projects;

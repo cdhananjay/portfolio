@@ -6,10 +6,10 @@ const iconLinks: { link: string; icon: ReactElement }[] = [
         link: 'https://github.com/cdhananjay',
         icon: <Github />,
     },
-    {
-        link: 'https://www.linkedin.com/in/cdhananjay/',
-        icon: <Linkedin />,
-    },
+    // {
+    //     link: 'https://www.linkedin.com/in/cdhananjay/',
+    //     icon: <Linkedin />,
+    // },
     {
         link: 'mailto:dhananjaychavan@tuta.io',
         icon: <Mail />,

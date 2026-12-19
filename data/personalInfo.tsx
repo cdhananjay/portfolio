@@ -11,8 +11,8 @@ type personalInfo = {
 const personalInfo: personalInfo = {
     name: 'Dhananjay',
     age: getAge('2006-12-18'), //yyyy-mm-dd
-    role: 'aspiring software engineer',
-    location: 'India',
+    role: 'Full Stack Developer',
+    location: 'Maharashtra, India',
     description: 'sophomore @iiitn cse',
 };
 
